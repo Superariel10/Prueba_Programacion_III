@@ -1,11 +1,11 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { LibrosService } from './users.service';
-import { LibrosController } from './users.controller';
-import { User } from './user.entity';
+import { LibrosService } from './libros.service';
+import { LibrosController } from './libros.controller';
+import { Libro } from './libros.entity';
 
 @Module({
-  imports: [TypeOrmModule.forFeature([User])],
+  imports: [TypeOrmModule.forFeature([Libro])],
   controllers: [LibrosController],
   providers: [LibrosService],
 })
