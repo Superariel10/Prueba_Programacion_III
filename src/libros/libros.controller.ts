@@ -1,14 +1,14 @@
 import { Controller, Get, Post, Put, Delete, Body, Param } from '@nestjs/common';
-import { LibrosService } from './users.service';
-import { LibrosUserDto } from './dto/create-user.dto';
-import { LibrosUserDto } from './dto/update-user.dto';
+import { LibrosService } from './libros.service';
+import { CreateLibrosDto } from './dto/create-libros.dto';
+import { UpdateLibrosDto } from './dto/update-libros.dto';
 
-@Controller('users')
+@Controller('libro')
 export class LibrosController {
   constructor(private readonly librosService: LibrosService) {}
 
   @Post()
-  create(@Body() createLibrosDto: LibrosUserDto) {
+  create(@Body() createLibrosDto: CreateLibrosDto) {
     return this.librosService.create(createLibrosDto);
   }
 

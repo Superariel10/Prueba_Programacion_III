@@ -3,7 +3,7 @@ import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
 @Entity('libro')
 export class Libro {
   @PrimaryGeneratedColumn('uuid')
-  id_PK: string;
+  id: string;
 
   @Column({ unique: true })
   isbn: string;
